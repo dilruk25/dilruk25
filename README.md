@@ -60,9 +60,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/tech-data-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/tech-data-light.svg?v=2" />
-    <img src="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/tech-data-dark.svg?v=2" alt="Databases and Caching: MySQL, MariaDB, Redis" width="840" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/tech-data-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/tech-data-light.svg?v=3" />
+    <img src="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/tech-data-dark.svg?v=3" alt="Databases and Caching: MySQL, MariaDB, Redis" width="840" />
   </picture>
 </p>
 
