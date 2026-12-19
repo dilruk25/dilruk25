@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import re
 import sys
 from html import escape
 from pathlib import Path
@@ -10,7 +11,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catppuccin import FONT_MONO, FONT_SANS, THEMES, Theme, minify_svg
 
-ASSETS_DIR = Path(__file__).resolve().parents[2] / "assets"
+ROOT_DIR = Path(__file__).resolve().parents[2]
+ASSETS_DIR = ROOT_DIR / "assets"
+ICONS_DIR = ROOT_DIR / ".github/data/skillicons"
 
 
 def write_svg(filename: str, content: str) -> None:
@@ -655,7 +658,22 @@ def build_projects(t: Theme) -> dict[str, str]:
     return result
 
 
-def build_stack_strips(t: Theme) -> dict[str, str]:
+def embed_icon_strip(slug: str, theme_name: str, x: int = 18, y: int = 12, target_h: int = 36) -> str:
+    """Load a bundled skillicons SVG and embed it as a sized nested <svg>."""
+    raw = (ICONS_DIR / f"icons-{slug}-{theme_name}.svg").read_text(encoding="utf-8").strip()
+    w_match = re.search(r'\bwidth="([0-9.]+)"', raw)
+    h_match = re.search(r'\bheight="([0-9.]+)"', raw)
+    orig_w = float(w_match.group(1)) if w_match else 160.5
+    orig_h = float(h_match.group(1)) if h_match else 48.0
+    scaled_w = round(orig_w * (target_h / orig_h), 2)
+    tag_end = raw.index(">") + 1
+    head = raw[:tag_end]
+    head = re.sub(r'\bwidth="[^"]+"', f'x="{x}" y="{y}" width="{scaled_w}"', head, count=1)
+    head = re.sub(r'\bheight="[^"]+"', f'height="{target_h}"', head, count=1)
+    return head + raw[tag_end:]
+
+
+def build_tech_cards(t: Theme) -> dict[str, str]:
     groups = [
         ("backend", "Backend Engineering", t.mauve, ("Java", "Spring Boot", "REST APIs", "Microservices", "Domain-Driven Design")),
         ("data", "Databases and Caching", t.blue, ("MySQL", "MariaDB", "Redis")),
@@ -674,26 +692,28 @@ def build_stack_strips(t: Theme) -> dict[str, str]:
             pw = max(48, round(len(item) * 6.9 + 22))
             pills.append(
                 f"""
-                <rect x="{cursor_x}" y="10" width="{pw}" height="24" rx="6" fill="{t.base}" stroke="{t.surface0}" stroke-width="1" />
-                <circle cx="{cursor_x + 11}" cy="22" r="2.2" fill="{accent}" />
-                <text x="{cursor_x + 19}" y="25.5" class="mono tag">{escape(item)}</text>"""
+                <rect x="{cursor_x}" y="56" width="{pw}" height="24" rx="6" fill="{t.base}" stroke="{t.surface0}" stroke-width="1" />
+                <circle cx="{cursor_x + 11}" cy="68" r="2.2" fill="{accent}" />
+                <text x="{cursor_x + 19}" y="71.5" class="mono tag">{escape(item)}</text>"""
             )
             cursor_x += pw + 8
         if cursor_x > 824:
-            raise ValueError(f"Stack strip {slug} overflowed width: {cursor_x}")
+            raise ValueError(f"Tech card {slug} overflowed width: {cursor_x}")
 
+        icons_svg = embed_icon_strip(slug, t.name)
         svg = f"""
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 44" width="840" height="44" role="img" aria-label="{escape(label)}: {escape(', '.join(items))}">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 92" width="840" height="92" role="img" aria-label="{escape(label)}: {escape(', '.join(items))}">
   <style>
     .mono {{ font-family: {FONT_MONO}; }}
     .tag {{ font-size: 11px; font-weight: 500; fill: {t.text}; }}
   </style>
-  <rect x="1" y="1" width="838" height="42" rx="10" fill="{t.mantle}" stroke="{t.surface0}" stroke-width="1.3" />
-  <rect x="1" y="9" width="3.5" height="26" rx="1.75" fill="{accent}" />
+  <rect x="1" y="1" width="838" height="90" rx="11" fill="{t.mantle}" stroke="{t.surface0}" stroke-width="1.3" />
+  <rect x="1" y="12" width="3.5" height="68" rx="1.75" fill="{accent}" />
+  {icons_svg}
   {''.join(pills)}
 </svg>
 """
-        result[f"stack-{slug}-{t.name}.svg"] = svg
+        result[f"tech-{slug}-{t.name}.svg"] = svg
     return result
 
 
@@ -763,7 +783,7 @@ def main() -> None:
             write_svg(fname, content)
         write_svg(f"wave-{theme.name}.svg", build_wave(theme))
         write_svg(f"interests-{theme.name}.svg", build_interests(theme))
-        for fname, content in build_stack_strips(theme).items():
+        for fname, content in build_tech_cards(theme).items():
             write_svg(fname, content)
         for fname, content in build_projects(theme).items():
             write_svg(fname, content)

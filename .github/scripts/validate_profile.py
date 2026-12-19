@@ -64,8 +64,8 @@ def parse_yaml(path: Path) -> dict:
 def validate_svgs() -> list[str]:
     errors: list[str] = []
     svg_files = sorted(ASSETS.glob("*.svg"))
-    if len(svg_files) != 70:
-        errors.append(f"Expected 70 SVG files, found {len(svg_files)}")
+    if len(svg_files) != 56:
+        errors.append(f"Expected 56 SVG files, found {len(svg_files)}")
 
     for svg_path in svg_files:
         text = svg_path.read_text(encoding="utf-8")
@@ -78,9 +78,7 @@ def validate_svgs() -> list[str]:
         if not root.tag.endswith("svg"):
             errors.append(f"{svg_path.name}: root tag is {root.tag}")
 
-        is_bundled_icon = svg_path.name.startswith("icons-")
-        required_attrs = ("viewBox", "width", "height") if is_bundled_icon else ("viewBox", "width", "height", "role", "aria-label")
-        for attr in required_attrs:
+        for attr in ("viewBox", "width", "height", "role", "aria-label"):
             if attr not in root.attrib:
                 errors.append(f"{svg_path.name}: missing attribute {attr}")
 
@@ -153,12 +151,14 @@ def validate_readme() -> list[str]:
         if word in lower:
             errors.append(f"README contains forbidden term: {word!r}")
 
-    local_assets = re.findall(r"\./assets/[A-Za-z0-9._-]+\.svg", text)
-    if not local_assets:
-        errors.append("No local SVG assets referenced in README")
-    for rel in set(local_assets):
-        if not (ROOT / rel[2:]).exists():
-            errors.append(f"Missing referenced asset: {rel}")
+    cdn_assets = re.findall(r"https://cdn\.jsdelivr\.net/gh/dilruk25/dilruk25@main/assets/([A-Za-z0-9._-]+\.svg)", text)
+    local_assets = re.findall(r"\./assets/([A-Za-z0-9._-]+\.svg)", text)
+    referenced = set(cdn_assets) | set(local_assets)
+    if not referenced:
+        errors.append("No SVG assets referenced in README")
+    for name in referenced:
+        if not (ASSETS / name).exists():
+            errors.append(f"Missing referenced asset: assets/{name}")
 
     pictures = re.findall(r"<picture>(.*?)</picture>", text, flags=re.DOTALL)
     if not pictures:
@@ -171,8 +171,11 @@ def validate_readme() -> list[str]:
         alt_match = re.search(r'<img\b[^>]*\balt="([^"]*)"', pic)
         if not alt_match or not alt_match.group(1).strip():
             errors.append(f"<picture> #{idx} missing non-empty img alt")
-        if "width=" not in pic:
-            errors.append(f"<picture> #{idx} missing img width attribute")
+
+        # Prevent mobile letterboxing gaps: wide images must not hardcode height="..."
+        w_match = re.search(r'\bwidth="(\d+)"', pic)
+        if w_match and int(w_match.group(1)) >= 300 and re.search(r'\bheight="\d+"', pic):
+            errors.append(f"<picture> #{idx} sets fixed height on wide image (causes mobile gap)")
 
     headings = re.findall(r"^#{1,6}\s+(.+)$", text, flags=re.MULTILINE)
     slugs = {github_slug(h) for h in headings}
@@ -197,7 +200,7 @@ def main() -> None:
         for err in all_errors:
             print(f"FAIL: {err}")
         raise SystemExit(1)
-    print("PASS: 70 SVGs, workflows, configs, and README.md validated cleanly.")
+    print("PASS: 56 SVGs, workflows, configs, and README.md validated cleanly.")
 
 
 if __name__ == "__main__":

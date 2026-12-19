@@ -1,4 +1,4 @@
-name: Generate Contribution Snake and Analytics
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -8,13 +8,11 @@ on:
     branches:
       - main
     paths:
-      - ".github/scripts/catppuccin.py"
-      - ".github/scripts/fetch_analytics.py"
       - ".github/workflows/generate-snake.yml"
   workflow_dispatch:
 
 concurrency:
-  group: snake-analytics-output
+  group: snake-output
   cancel-in-progress: true
 
 permissions:
@@ -22,7 +20,7 @@ permissions:
 
 jobs:
   generate:
-    name: Generate snake and cache analytics SVGs
+    name: Generate and publish snake SVGs
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -42,12 +40,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Cache GitHub analytics SVGs
-        env:
-          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        run: python3 .github/scripts/fetch_analytics.py
-
-      - name: Publish snake and analytics SVGs to output branch
+      - name: Publish snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
