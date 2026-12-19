@@ -35,11 +35,13 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-light.svg" />
-    <img src="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-dark.svg" alt="Rotating YouTube Music Track — EDM, Dance, Trance, Pop" width="840" />
-  </picture>
+  <a href="https://www.youtube.com/watch?v=xAR6N9N8e6U" target="_blank" rel="noopener noreferrer" title="Listen on YouTube">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-light.svg" />
+      <img src="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-dark.svg" alt="Rotating YouTube Music Track — Click to listen on YouTube" width="840" />
+    </picture>
+  </a>
 </p>
 
 ### Technical Stack

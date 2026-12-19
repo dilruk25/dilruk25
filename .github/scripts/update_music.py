@@ -237,7 +237,7 @@ def render_music_svg(track: Track, index: int, total: int, t: Theme) -> str:
     )
 
     badge_w = len(badge) * 6.7 + 24
-    badge_x = 824 - badge_w
+    badge_x = 824 - badge_w - 24
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104" role="img" aria-label="{html.escape(badge)}: {html.escape(title_text)}">
   <defs>
@@ -279,6 +279,7 @@ def render_music_svg(track: Track, index: int, total: int, t: Theme) -> str:
   <rect x="{badge_x:.1f}" y="16" width="{badge_w:.1f}" height="20" rx="10" fill="{t.base}" stroke="{t.teal}" stroke-opacity="0.45" stroke-width="1" />
   <circle cx="{badge_x + 11:.1f}" cy="26" r="2.5" fill="{t.teal}" />
   <text x="{badge_x + 19:.1f}" y="29.5" class="mono badge">{html.escape(badge)}</text>
+  <path d="M808 21 H816 V29 M816 21 L807 30" fill="none" stroke="{t.subtext}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
 
   <text x="160" y="46" class="sans title">{html.escape(title_text)}</text>
   <text x="160" y="70" class="sans sub">{html.escape(artist_text)}</text>
