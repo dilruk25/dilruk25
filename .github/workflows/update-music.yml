@@ -9,9 +9,14 @@ on:
       - main
     paths:
       - ".github/data/youtube-music.json"
+      - ".github/scripts/catppuccin.py"
       - ".github/scripts/update_music.py"
       - ".github/workflows/update-music.yml"
   workflow_dispatch:
+
+concurrency:
+  group: music-output
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -25,6 +30,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
 
       - name: Generate rotating music SVGs
         run: python3 .github/scripts/update_music.py

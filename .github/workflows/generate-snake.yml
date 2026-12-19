@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Contribution Snake and Analytics
 
 on:
   schedule:
@@ -8,21 +8,29 @@ on:
     branches:
       - main
     paths:
+      - ".github/scripts/catppuccin.py"
+      - ".github/scripts/fetch_analytics.py"
       - ".github/workflows/generate-snake.yml"
   workflow_dispatch:
+
+concurrency:
+  group: snake-analytics-output
+  cancel-in-progress: true
 
 permissions:
   contents: write
 
 jobs:
   generate:
-    name: Generate and publish snake SVGs
+    name: Generate snake and cache analytics SVGs
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
 
       - name: Generate contribution snake SVGs (Catppuccin Latte & Mocha)
         uses: Platane/snk/svg-only@v3
@@ -34,7 +42,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish snake SVGs to output branch
+      - name: Cache GitHub analytics SVGs
+        env:
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/fetch_analytics.py
+
+      - name: Publish snake and analytics SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
