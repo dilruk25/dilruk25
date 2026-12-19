@@ -87,7 +87,7 @@ def validate_svgs() -> list[str]:
             .replace("http://www.w3.org/1999/xlink", "")
             .lower()
         )
-        for banned in ("<script", "<foreignobject", "http://", "https://", "@import"):
+        for banned in ("<script", "<foreignobject", "http://", "https://", "@import", "undefined"):
             if banned in lower:
                 errors.append(f"{svg_path.name}: contains disallowed construct {banned}")
 
@@ -151,7 +151,7 @@ def validate_readme() -> list[str]:
         if word in lower:
             errors.append(f"README contains forbidden term: {word!r}")
 
-    cdn_assets = re.findall(r"https://cdn\.jsdelivr\.net/gh/dilruk25/dilruk25@main/assets/([A-Za-z0-9._-]+\.svg)", text)
+    cdn_assets = re.findall(r"https://cdn\.jsdelivr\.net/gh/dilruk25/dilruk25@main/assets/([A-Za-z0-9._-]+\.svg)(?:\?[^\s\"<>]+)?", text)
     local_assets = re.findall(r"\./assets/([A-Za-z0-9._-]+\.svg)", text)
     referenced = set(cdn_assets) | set(local_assets)
     if not referenced:
