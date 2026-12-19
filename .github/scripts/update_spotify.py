@@ -89,12 +89,23 @@ def refresh_access_token(client_id: str, client_secret: str, refresh_token: str)
         headers={
             "Authorization": f"Basic {creds}",
             "Content-Type": "application/x-www-form-urlencoded",
+            "User-Agent": "dilruk25-spotify-card",
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    return data["access_token"]
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        return data["access_token"]
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")
+        try:
+            err = json.loads(body)
+            code = err.get("error", "unknown")
+            desc = err.get("error_description", body)
+        except json.JSONDecodeError:
+            code, desc = "http_error", body
+        raise RuntimeError(f"Spotify token refresh failed ({exc.code} {code}): {desc}") from exc
 
 
 def spotify_get(path: str, access_token: str) -> tuple[int, dict | None]:
@@ -266,10 +277,15 @@ def render_spotify_svg(track: TrackInfo | None, t: Theme) -> str:
 """
 
 
+def clean_secret(name: str) -> str:
+    """Read an environment secret and strip accidental whitespace or quotes."""
+    return os.environ[name].strip().strip("\"'")
+
+
 def main() -> None:
-    client_id = os.environ["SPOTIFY_CLIENT_ID"]
-    client_secret = os.environ["SPOTIFY_CLIENT_SECRET"]
-    refresh_token = os.environ["SPOTIFY_REFRESH_TOKEN"]
+    client_id = clean_secret("SPOTIFY_CLIENT_ID")
+    client_secret = clean_secret("SPOTIFY_CLIENT_SECRET")
+    refresh_token = clean_secret("SPOTIFY_REFRESH_TOKEN")
 
     access_token = refresh_access_token(client_id, client_secret, refresh_token)
     track = fetch_current_or_recent(access_token)
