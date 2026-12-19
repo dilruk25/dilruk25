@@ -36,9 +36,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/spotify-output/spotify-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/spotify-output/spotify-light.svg" />
-    <img src="https://raw.githubusercontent.com/dilruk25/dilruk25/spotify-output/spotify-dark.svg" alt="Spotify Now Playing — EDM, Dance, Trance, Pop" width="840" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-light.svg" />
+    <img src="https://raw.githubusercontent.com/dilruk25/dilruk25/music-output/music-dark.svg" alt="Rotating YouTube Music Track — EDM, Dance, Trance, Pop" width="840" />
   </picture>
 </p>
 
