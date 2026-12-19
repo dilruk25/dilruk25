@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 36" width="122" height="36" role="img" aria-label="GitHub">
+  <style>
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #cdd6f4; }
+  </style>
+  <rect x="1" y="1" width="120" height="34" rx="8" fill="#181825" stroke="#313244" stroke-width="1.2" />
+  <rect x="1" y="7" width="3" height="22" rx="1.5" fill="#cba6f7" />
+  <path d="M18 11.5a6.5 6.5 0 0 0-2.05 12.67c.32.06.44-.14.44-.31v-1.1c-1.8.39-2.18-.87-2.18-.87-.3-.75-.72-.95-.72-.95-.59-.4.04-.39.04-.39.65.05.99.67.99.67.58.99 1.52.7 1.89.54.06-.42.23-.7.41-.86-1.44-.16-2.95-.72-2.95-3.2 0-.71.25-1.29.67-1.74-.07-.16-.29-.82.06-1.72 0 0 .55-.18 1.79.66a6.2 6.2 0 0 1 3.26 0c1.24-.84 1.79-.66 1.79-.66.35.9.13 1.56.06 1.72.42.45.67 1.03.67 1.74 0 2.49-1.51 3.04-2.96 3.2.23.2.44.6.44 1.21v1.8c0 .17.12.37.44.31A6.5 6.5 0 0 0 18 11.5z" fill="#cba6f7" />
+  <text x="33" y="22.5" class="lbl">GitHub</text>
+</svg>

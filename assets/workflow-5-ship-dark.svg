@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 98" width="156" height="98" role="img" aria-label="SHIP: Docker · CI/CD">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .num { font-size: 10px; font-weight: 700; fill: #f9e2af; opacity: 0.85; }
+    .stage { font-size: 13px; font-weight: 700; letter-spacing: 1px; fill: #cdd6f4; }
+    .sub { font-size: 10px; font-weight: 500; fill: #a6adc8; }
+    .node-pulse {
+      animation: pulseGlow 3s ease-in-out 2.4s infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.75; }
+      35% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .node-pulse { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="154" height="96" rx="10" fill="#181825" stroke="#313244" stroke-width="1.5" />
+  <rect x="12" y="1" width="132" height="2.5" rx="1.25" fill="#f9e2af" opacity="0.85" />
+
+  <rect x="12" y="13" width="26" height="26" rx="6" fill="#1e1e2e" stroke="#313244" stroke-width="1" />
+  <g class="node-pulse">
+    <path d="M18 23.5 L25 19.5 L32 23.5 V30 L25 34 L18 30 Z" fill="none" stroke="#f9e2af" stroke-width="1.8" stroke-linejoin="round" /><path d="M18 23.5 L25 27.2 L32 23.5 M25 27.2 V34" fill="none" stroke="#f9e2af" stroke-width="1.6" stroke-linejoin="round" />
+  </g>
+
+  <text x="142" y="25" text-anchor="end" class="mono num">05</text>
+  <text x="14" y="57" class="sans stage">SHIP</text>
+  <text x="14" y="73" class="sans sub">Docker · CI/CD</text>
+
+  <line x1="14" y1="86" x2="142" y2="86" stroke="#313244" stroke-width="2" stroke-linecap="round" />
+  <circle cx="14" cy="86" r="2.8" fill="#f9e2af">
+    <animate attributeName="cx" values="14;142" dur="3s" begin="2.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3s" begin="2.4s" repeatCount="indefinite" />
+  </circle>
+  
+</svg>
