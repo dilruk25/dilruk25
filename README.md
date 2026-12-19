@@ -50,11 +50,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,maven&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,maven&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,spring,maven&theme=dark" alt="Backend Engineering: Java, Spring Boot, Maven" height="44" />
+    <img src="https://skillicons.dev/icons?i=java,spring,maven&theme=dark" alt="Backend Engineering: Java, Spring Boot, Maven" height="42" />
   </picture>
 </p>
 
-`Java` · `Spring Boot` · `REST APIs` · `Microservices` · `Domain-Driven Design`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-backend-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-backend-light.svg" />
+    <img src="./assets/stack-backend-dark.svg" alt="Backend Engineering: Java, Spring Boot, REST APIs, Microservices, Domain-Driven Design" width="840" />
+  </picture>
+</p>
 
 #### Databases and Caching
 
@@ -62,11 +68,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mariadb,redis&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mariadb,redis&theme=light" />
-    <img src="https://skillicons.dev/icons?i=mysql,mariadb,redis&theme=dark" alt="Databases and Caching: MySQL, MariaDB, Redis" height="44" />
+    <img src="https://skillicons.dev/icons?i=mysql,mariadb,redis&theme=dark" alt="Databases and Caching: MySQL, MariaDB, Redis" height="42" />
   </picture>
 </p>
 
-`MySQL` · `MariaDB` · `Redis`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-data-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-data-light.svg" />
+    <img src="./assets/stack-data-dark.svg" alt="Databases and Caching: MySQL, MariaDB, Redis" width="840" />
+  </picture>
+</p>
 
 #### Messaging and Distributed Systems
 
@@ -74,11 +86,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,rabbitmq&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kafka,rabbitmq&theme=light" />
-    <img src="https://skillicons.dev/icons?i=kafka,rabbitmq&theme=dark" alt="Messaging and Distributed Systems: Apache Kafka, RabbitMQ" height="44" />
+    <img src="https://skillicons.dev/icons?i=kafka,rabbitmq&theme=dark" alt="Messaging and Distributed Systems: Apache Kafka, RabbitMQ" height="42" />
   </picture>
 </p>
 
-`Apache Kafka` · `RabbitMQ` · `Event-Driven Architecture` · `Distributed Systems`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-messaging-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-messaging-light.svg" />
+    <img src="./assets/stack-messaging-dark.svg" alt="Messaging and Distributed Systems: Apache Kafka, RabbitMQ, Event-Driven Architecture, Distributed Systems" width="840" />
+  </picture>
+</p>
 
 #### Frontend Development
 
@@ -86,15 +104,35 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind&theme=dark" alt="Frontend Development: TypeScript, JavaScript, React, HTML, CSS, Tailwind CSS" height="44" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind&theme=dark" alt="Frontend Development: TypeScript, JavaScript, React, HTML, CSS, Tailwind CSS" height="42" />
   </picture>
 </p>
 
-`TypeScript` · `JavaScript` · `React` · `HTML` · `CSS` · `Tailwind CSS`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-frontend-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-frontend-light.svg" />
+    <img src="./assets/stack-frontend-dark.svg" alt="Frontend Development: TypeScript, JavaScript, React, HTML, CSS, Tailwind CSS" width="840" />
+  </picture>
+</p>
 
 #### Testing and Quality
 
-`Postman` · `GitLab CI/CD` · `Software Quality` · `API Design`
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman,gitlab&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postman,gitlab&theme=light" />
+    <img src="https://skillicons.dev/icons?i=postman,gitlab&theme=dark" alt="Testing and Quality: Postman, GitLab CI/CD" height="42" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-testing-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-testing-light.svg" />
+    <img src="./assets/stack-testing-dark.svg" alt="Testing and Quality: Postman, GitLab CI/CD, Software Quality, API Design" width="840" />
+  </picture>
+</p>
 
 #### DevOps and Tools
 
@@ -102,11 +140,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,gitlab,linux,postman,datagrip&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,gitlab,linux,postman,datagrip&theme=light" />
-    <img src="https://skillicons.dev/icons?i=docker,git,gitlab,linux,postman,datagrip&theme=dark" alt="DevOps and Tools: Docker, Git, GitLab, Linux, Postman, DataGrip" height="44" />
+    <img src="https://skillicons.dev/icons?i=docker,git,gitlab,linux,postman,datagrip&theme=dark" alt="DevOps and Tools: Docker, Git, GitLab, Linux, Postman, DataGrip" height="42" />
   </picture>
 </p>
 
-`Docker` · `Git` · `GitLab` · `GitLab CI/CD` · `Linux` · `Maven` · `Postman` · `DataGrip`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-devops-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-devops-light.svg" />
+    <img src="./assets/stack-devops-dark.svg" alt="DevOps and Tools: Docker, Git, GitLab, GitLab CI/CD, Linux, Maven, Postman, DataGrip" width="840" />
+  </picture>
+</p>
 
 #### Additional Programming
 
@@ -114,11 +158,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Additional Programming: Python" height="44" />
+    <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Additional Programming: Python" height="42" />
   </picture>
 </p>
 
-`Python`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-languages-light.svg" />
+    <img src="./assets/stack-languages-dark.svg" alt="Additional Programming: Python" width="840" />
+  </picture>
+</p>
 
 ---
 
