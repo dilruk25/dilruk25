@@ -133,6 +133,13 @@
 ### Featured Projects
 
 <p align="center">
+  <a href="https://dilruk25.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/project-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/project-portfolio-light.svg" />
+      <img src="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/project-portfolio-dark.svg" alt="portfolio: Developer portfolio website in Catppuccin Mocha and Latte" width="840" />
+    </picture>
+  </a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/project-Ticketcorner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/project-Ticketcorner-light.svg" />
@@ -266,6 +273,13 @@
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/contact-stackoverflow-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/contact-stackoverflow-light.svg" />
       <img src="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/contact-stackoverflow-dark.svg" alt="Stack Overflow: user 22343313" height="36" />
+    </picture>
+  </a>
+  <a href="https://dilruk25.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/contact-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/contact-portfolio-light.svg" />
+      <img src="https://cdn.jsdelivr.net/gh/dilruk25/dilruk25@main/assets/contact-portfolio-dark.svg" alt="Portfolio: dilruk25.github.io/portfolio" height="36" />
     </picture>
   </a>
 </p>

@@ -467,6 +467,15 @@ def build_contacts(t: Theme) -> dict[str, str]:
             164,
             '<path d="M13 19.5 V23 H23 V19.5 M15 20.5 H21 M15.3 18 L21.1 19.2 M16.3 15.3 L21.7 17.8 M18 12.8 L22.5 16.5" fill="none" stroke="{c}" stroke-width="1.5" stroke-linecap="round" />',
         ),
+        (
+            "portfolio",
+            "Portfolio",
+            t.teal,
+            128,
+            '<circle cx="18" cy="18" r="6.2" fill="none" stroke="{c}" stroke-width="1.5" />'
+            '<ellipse cx="18" cy="18" rx="2.8" ry="6.2" fill="none" stroke="{c}" stroke-width="1.3" />'
+            '<line x1="12" y1="18" x2="24" y2="18" stroke="{c}" stroke-width="1.3" />',
+        ),
     ]
 
     result: dict[str, str] = {}
@@ -553,6 +562,15 @@ def build_projects(t: Theme) -> dict[str, str]:
             t.mauve,
             ("Backend",),
             False,
+        ),
+        (
+            "portfolio",
+            "Developer portfolio website in Catppuccin Mocha & Latte",
+            "Completed",
+            t.green,
+            t.teal,
+            ("Next.js", "TypeScript", "Tailwind CSS"),
+            True,
         ),
         (
             "employee-management-system",

@@ -64,8 +64,8 @@ def parse_yaml(path: Path) -> dict:
 def validate_svgs() -> list[str]:
     errors: list[str] = []
     svg_files = sorted(ASSETS.glob("*.svg"))
-    if len(svg_files) != 56:
-        errors.append(f"Expected 56 SVG files, found {len(svg_files)}")
+    if len(svg_files) != 60:
+        errors.append(f"Expected 60 SVG files, found {len(svg_files)}")
 
     for svg_path in svg_files:
         text = svg_path.read_text(encoding="utf-8")
@@ -200,7 +200,7 @@ def main() -> None:
         for err in all_errors:
             print(f"FAIL: {err}")
         raise SystemExit(1)
-    print("PASS: 56 SVGs, workflows, configs, and README.md validated cleanly.")
+    print("PASS: 60 SVGs, workflows, configs, and README.md validated cleanly.")
 
 
 if __name__ == "__main__":
