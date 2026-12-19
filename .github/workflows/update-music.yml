@@ -7,11 +7,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - ".github/data/youtube-music.json"
-      - ".github/scripts/catppuccin.py"
-      - ".github/scripts/update_music.py"
-      - ".github/workflows/update-music.yml"
   workflow_dispatch:
 
 concurrency:
