@@ -19,11 +19,11 @@
 ### Engineering Workflow
 
 <p align="center">
-  <a href="#backend-engineering" title="BUILD: APIs, backend development and application logic"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-1-build-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-1-build-light.svg" /><img src="./assets/workflow-1-build-dark.svg" alt="Stage 01: BUILD — Java, Spring, APIs" width="156" /></picture></a>
-  <a href="#databases-and-caching" title="DATA: Databases and caching"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-2-data-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-2-data-light.svg" /><img src="./assets/workflow-2-data-dark.svg" alt="Stage 02: DATA — MySQL, MariaDB, Redis" width="156" /></picture></a>
-  <a href="#messaging-and-distributed-systems" title="EVENTS: Kafka, RabbitMQ and asynchronous communication"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-3-events-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-3-events-light.svg" /><img src="./assets/workflow-3-events-dark.svg" alt="Stage 03: EVENTS — Kafka, RabbitMQ" width="156" /></picture></a>
-  <a href="#engineering-interests" title="TEST: Testing, quality and reliability"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-4-test-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-4-test-light.svg" /><img src="./assets/workflow-4-test-dark.svg" alt="Stage 04: TEST — Quality and Reliability" width="156" /></picture></a>
-  <a href="#devops-and-tools" title="SHIP: Docker, CI/CD and delivery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-5-ship-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-5-ship-light.svg" /><img src="./assets/workflow-5-ship-dark.svg" alt="Stage 05: SHIP — Docker and CI/CD" width="156" /></picture></a>
+  <a href="#user-content-backend-engineering" title="BUILD: APIs, backend development and application logic"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-1-build-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-1-build-light.svg" /><img src="./assets/workflow-1-build-dark.svg" alt="Stage 01: BUILD — Java, Spring, APIs" width="156" /></picture></a>
+  <a href="#user-content-databases-and-caching" title="DATA: Databases and caching"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-2-data-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-2-data-light.svg" /><img src="./assets/workflow-2-data-dark.svg" alt="Stage 02: DATA — MySQL, MariaDB, Redis" width="156" /></picture></a>
+  <a href="#user-content-messaging-and-distributed-systems" title="EVENTS: Kafka, RabbitMQ and asynchronous communication"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-3-events-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-3-events-light.svg" /><img src="./assets/workflow-3-events-dark.svg" alt="Stage 03: EVENTS — Kafka, RabbitMQ" width="156" /></picture></a>
+  <a href="#user-content-testing-and-quality" title="TEST: Testing, quality and reliability"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-4-test-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-4-test-light.svg" /><img src="./assets/workflow-4-test-dark.svg" alt="Stage 04: TEST — Quality and Reliability" width="156" /></picture></a>
+  <a href="#user-content-devops-and-tools" title="SHIP: Docker, CI/CD and delivery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-5-ship-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/workflow-5-ship-light.svg" /><img src="./assets/workflow-5-ship-dark.svg" alt="Stage 05: SHIP — Docker and CI/CD" width="156" /></picture></a>
 </p>
 
 <p align="center">
@@ -84,6 +84,10 @@
 
 `TypeScript` · `JavaScript` · `React` · `HTML` · `CSS` · `Tailwind CSS`
 
+#### Testing and Quality
+
+`Postman` · `GitLab CI/CD` · `Software Quality` · `API Design`
+
 #### DevOps and Tools
 
 <p>
@@ -112,35 +116,74 @@
 
 ### Engineering Interests
 
-| Core Architecture | Distributed & Data | Craft & Quality |
-| :--- | :--- | :--- |
-| Backend Systems | Distributed Systems | API Design |
-| Microservices Architecture | Event-Driven Architecture | Software Quality |
-| Domain-Driven Design | Database Design | Performance and Maintainability |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/interests-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/interests-light.svg" />
+    <img src="./assets/interests-dark.svg" alt="Engineering Interests: Core Architecture, Distributed and Data, Craft and Quality" width="840" />
+  </picture>
+</p>
 
 ---
 
 ### Featured Projects
 
-| Project | Description | Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| **portfolio** | Personal developer portfolio web project | `TypeScript` | [dilruk25/portfolio](https://github.com/dilruk25/portfolio) |
-| **expense-tracker** | Web application for tracking expenses | `HTML` · `CSS` | [dilruk25/expense-tracker](https://github.com/dilruk25/expense-tracker) |
-| **Flame-Jumper-Red-Cap-Rescue** | Interactive browser mini-game project | `JavaScript` | [dilruk25/Flame-Jumper-Red-Cap-Rescue](https://github.com/dilruk25/Flame-Jumper-Red-Cap-Rescue) |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-Ticketcorner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-Ticketcorner-light.svg" />
+    <img src="./assets/project-Ticketcorner-dark.svg" alt="Ticketcorner: Completed backend system" width="840" />
+  </picture>
+  <a href="https://github.com/dilruk25/employee-management-system" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-employee-management-system-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-employee-management-system-light.svg" />
+      <img src="./assets/project-employee-management-system-dark.svg" alt="employee-management-system: Spring Boot REST API with controller, service, and JPA persistence layers" width="840" />
+    </picture>
+  </a>
+  <a href="https://github.com/dilruk25/book-trail" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-book-trail-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-book-trail-light.svg" />
+      <img src="./assets/project-book-trail-dark.svg" alt="book-trail: Library Book Lending system web application" width="840" />
+    </picture>
+  </a>
+  <a href="https://github.com/dilruk25/occacia-monorepo" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-occacia-monorepo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-occacia-monorepo-light.svg" />
+      <img src="./assets/project-occacia-monorepo-dark.svg" alt="occacia-monorepo: AI-Powered Occasion Planning Marketplace" width="840" />
+    </picture>
+  </a>
+  <a href="https://github.com/dilruk25/plane-booking-system" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-plane-booking-system-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-plane-booking-system-light.svg" />
+      <img src="./assets/project-plane-booking-system-dark.svg" alt="plane-booking-system: Java seat allocation and booking management system" width="840" />
+    </picture>
+  </a>
+  <a href="https://github.com/dilruk25/Flame-Jumper-Red-Cap-Rescue" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-Flame-Jumper-Red-Cap-Rescue-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-Flame-Jumper-Red-Cap-Rescue-light.svg" />
+      <img src="./assets/project-Flame-Jumper-Red-Cap-Rescue-dark.svg" alt="Flame-Jumper-Red-Cap-Rescue: Interactive browser mini-game with score progression and asset pipeline" width="840" />
+    </picture>
+  </a>
+</p>
 
 ---
 
 ### GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/dilruk25">
+  <a href="https://github.com/dilruk25" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dilruk25&show_icons=true&hide_border=true&theme=catppuccin_mocha" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=dilruk25&show_icons=true&hide_border=true&theme=catppuccin_latte" />
       <img src="https://github-stats-extended.vercel.app/api?username=dilruk25&show_icons=true&hide_border=true&theme=catppuccin_mocha" alt="Dilruk Jayasinghe's GitHub statistics" height="168" />
     </picture>
   </a>
-  <a href="https://github.com/dilruk25?tab=repositories">
+  <a href="https://github.com/dilruk25?tab=repositories" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dilruk25&layout=compact&hide_border=true&theme=catppuccin_mocha" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dilruk25&layout=compact&hide_border=true&theme=catppuccin_latte" />
@@ -150,7 +193,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dilruk25">
+  <a href="https://github.com/dilruk25" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dilruk25&hide_border=true&theme=catppuccin-mocha" />
       <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=dilruk25&hide_border=true&theme=catppuccin-latte" />
@@ -160,11 +203,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dilruk25?tab=overview">
+  <a href="https://github.com/dilruk25?tab=overview" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dilruk25&bg_color=1e1e2e&color=cdd6f4&title_color=94e2d5&line=cba6f7&point=89b4fa&area=true&area_color=313244&hide_border=true" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dilruk25&bg_color=eff1f5&color=4c4f69&title_color=179299&line=8839ef&point=1e66f5&area=true&area_color=ccd0da&hide_border=true" />
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=dilruk25&bg_color=1e1e2e&color=cdd6f4&title_color=94e2d5&line=cba6f7&point=89b4fa&area=true&area_color=313244&hide_border=true" alt="GitHub contribution activity graph for dilruk25" width="840" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dilruk25&bg_color=1e1e2e&color=cdd6f4&title_color=94e2d5&line=cba6f7&point=89b4fa&area=true&area_color=313244&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dilruk25&bg_color=eff1f5&color=4c4f69&title_color=179299&line=8839ef&point=1e66f5&area=true&area_color=ccd0da&hide_border=true" />
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dilruk25&bg_color=1e1e2e&color=cdd6f4&title_color=94e2d5&line=cba6f7&point=89b4fa&area=true&area_color=313244&hide_border=true" alt="GitHub contribution activity graph for dilruk25" width="840" />
     </picture>
   </a>
 </p>
@@ -172,7 +215,7 @@
 ### Contribution Snake
 
 <p align="center">
-  <a href="https://github.com/dilruk25">
+  <a href="https://github.com/dilruk25" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/output/github-contribution-grid-snake-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilruk25/dilruk25/output/github-contribution-grid-snake.svg" />
@@ -186,35 +229,35 @@
 ### Connect
 
 <p align="center">
-  <a href="https://github.com/dilruk25">
+  <a href="https://github.com/dilruk25" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-github-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contact-github-light.svg" />
       <img src="./assets/contact-github-dark.svg" alt="GitHub: dilruk25" height="36" />
     </picture>
   </a>
-  <a href="https://lk.linkedin.com/in/dilruk-jayasinghe-842839283">
+  <a href="https://lk.linkedin.com/in/dilruk-jayasinghe-842839283" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contact-linkedin-light.svg" />
       <img src="./assets/contact-linkedin-dark.svg" alt="LinkedIn: Dilruk Jayasinghe" height="36" />
     </picture>
   </a>
-  <a href="mailto:dilrukjayasinghe25@outlook.com">
+  <a href="mailto:dilrukjayasinghe25@outlook.com" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contact-email-light.svg" />
       <img src="./assets/contact-email-dark.svg" alt="Email: dilrukjayasinghe25@outlook.com" height="36" />
     </picture>
   </a>
-  <a href="https://leetcode.com/dilruk25">
+  <a href="https://leetcode.com/dilruk25" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-leetcode-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contact-leetcode-light.svg" />
       <img src="./assets/contact-leetcode-dark.svg" alt="LeetCode: dilruk25" height="36" />
     </picture>
   </a>
-  <a href="https://stackoverflow.com/users/22343313">
+  <a href="https://stackoverflow.com/users/22343313" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-stackoverflow-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contact-stackoverflow-light.svg" />
